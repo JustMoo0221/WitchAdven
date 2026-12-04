@@ -1,9 +1,29 @@
-[57152:10720:1121/081739.887:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[57152:53096:1121/081740.086:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[57152:10720:1121/081740.177:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[57152:10720:1121/081746.792:ERROR:device_event_log_impl.cc(196)] [08:17:46.136] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[4804:65696:1121/081746.797:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4470A00E22CA6E977621B918A74480AC will be ignored
-[57152:10720:1121/083244.626:ERROR:device_event_log_impl.cc(196)] [08:32:42.709] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[57152:10720:1121/083245.523:ERROR:device_event_log_impl.cc(196)] [08:32:45.400] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[57152:10720:1121/083315.406:ERROR:device_event_log_impl.cc(196)] [08:33:15.406] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[57152:10720:1121/083802.940:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[32716:11352:1203/205907.304:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[32716:29484:1203/205907.550:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[32716:11352:1203/205907.659:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[35364:2224:1203/205914.655:ERROR:backend_impl.cc(989)] Critical error found -8
+[35364:2224:1203/205914.679:ERROR:entry_impl.cc(955)] Failed to save user data
+[35364:2224:1203/205914.679:ERROR:entry_impl.cc(955)] Failed to save user data
+[32716:11352:1203/205915.006:ERROR:device_event_log_impl.cc(196)] [20:59:14.656] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[35116:29152:1203/205915.326:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C5555AE7981101B4A2282AA4FAFF1FC1 will be ignored
+[29708:23540:1203/205916.850:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[29708:29456:1203/205916.900:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[29708:29456:1203/205916.901:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[29708:29456:1203/205916.902:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32716:29848:1203/205917.659:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[35364:34140:1203/205918.029:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 45
+[32716:11352:1203/205918.320:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[32716:11352:1203/205918.320:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[32716:11352:1203/205918.320:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[32716:11352:1203/205918.320:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[32716:29848:1203/205918.324:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[27352:12132:1203/205919.651:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:28504:1203/205919.738:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:28504:1203/205919.738:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:28504:1203/205919.739:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:12132:1203/205925.861:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:12132:1203/205925.884:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:28504:1203/205925.896:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:28504:1203/205925.896:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[27352:28504:1203/205925.896:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32716:11352:1203/224233.777:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
