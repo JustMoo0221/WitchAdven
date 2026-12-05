@@ -1,0 +1,15 @@
+[18504:32216:1205/041347.278:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18504:32216:1205/041347.458:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[18504:24780:1205/041347.548:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[18504:32216:1205/041347.638:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[21836:25484:1205/041350.651:ERROR:backend_impl.cc(989)] Critical error found -8
+[21836:25484:1205/041350.721:WARNING:storage_block-inl.h(138)] Failed data load.
+[21836:25484:1205/041350.721:WARNING:storage_block-inl.h(138)] Failed data load.
+[21836:25484:1205/041350.722:ERROR:entry_impl.cc(955)] Failed to save user data
+[12444:20508:1205/041351.049:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-E9D6A4ECF4B6A787AE73EAD82F627961 will be ignored
+[18504:32216:1205/041354.152:ERROR:device_event_log_impl.cc(196)] [04:13:54.145] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18504:32216:1205/051652.782:ERROR:device_event_log_impl.cc(196)] [05:16:52.774] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18504:32216:1205/051711.242:ERROR:device_event_log_impl.cc(196)] [05:17:11.243] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18504:32216:1205/060851.875:ERROR:device_event_log_impl.cc(196)] [06:08:51.116] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18504:32216:1205/060853.863:ERROR:device_event_log_impl.cc(196)] [06:08:53.833] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18504:32216:1205/060916.011:ERROR:device_event_log_impl.cc(196)] [06:09:16.010] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
