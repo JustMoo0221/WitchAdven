@@ -1,0 +1,8 @@
+[31896:19600:1205/071804.504:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[31896:28904:1205/071804.542:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[31896:19600:1205/071804.557:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[37556:17300:1205/071806.416:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-926530E78DDACD7CA8CD6BC08FD11E82 will be ignored
+[31896:19600:1205/071810.521:ERROR:device_event_log_impl.cc(196)] [07:18:10.512] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[31896:19600:1205/075929.358:ERROR:device_event_log_impl.cc(196)] [07:59:29.348] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[31896:19600:1205/075934.732:ERROR:device_event_log_impl.cc(196)] [07:59:34.720] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[31896:19600:1205/085907.294:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
