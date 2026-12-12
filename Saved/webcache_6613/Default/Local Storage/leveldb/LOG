@@ -1,3 +1,6 @@
-2026/12/05-10:09:28.237 b410 Reusing MANIFEST C:\Users\finnn\Documents\Unreal Projects\WitchAdven\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/05-10:09:28.247 b410 Recovering log #3
-2026/12/05-10:09:28.250 b410 Reusing old log C:\Users\finnn\Documents\Unreal Projects\WitchAdven\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/11-14:33:13.908 9f1c Reusing MANIFEST C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/11-14:33:13.943 9f1c Recovering log #3
+2026/12/11-14:33:13.974 9f1c Reusing old log C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/11-14:56:19.871 8f4 Level-0 table #5: started
+2026/12/11-14:56:19.887 8f4 Level-0 table #5: 61078 bytes OK
+2026/12/11-14:56:19.890 8f4 Delete type=0 #3
