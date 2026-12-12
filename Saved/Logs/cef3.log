@@ -1,15 +1,7 @@
-[34612:27264:1211/143312.872:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[34612:27264:1211/143313.164:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
-[34612:36968:1211/143313.292:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[34612:27264:1211/143313.382:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[34612:24920:1211/143322.339:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[34612:24920:1211/143322.351:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[34612:24920:1211/143322.354:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[34612:24920:1211/143322.360:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\alema\Documents\github\Tower of the Lych\WitchAdven\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[34612:36968:1211/143322.765:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[34612:36968:1211/143322.772:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[38116:37312:1211/143325.813:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[38116:37312:1211/143325.849:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[38116:37312:1211/143338.213:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[38116:37312:1211/143350.437:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[34612:27264:1211/145620.032:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[20476:27156:1211/212751.115:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20476:27156:1211/212751.268:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[20476:7788:1211/212751.376:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[20476:27156:1211/212751.498:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[31580:31588:1211/212755.819:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-711F1762D1F8C6AE60544A3F1F294829 will be ignored
+[20476:27156:1211/212758.927:ERROR:device_event_log_impl.cc(196)] [21:27:58.923] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20476:27156:1211/232848.705:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
